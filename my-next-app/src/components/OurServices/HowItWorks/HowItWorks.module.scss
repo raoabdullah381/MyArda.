@@ -1,0 +1,143 @@
+// Main Section Background
+.section {
+  @apply w-full px-9 py-12 bg-transparent;
+}
+
+// Header Bar
+.headerBar {
+  @apply w-full py-3 px-9 mb-2 text-center bg-gradient-to-r from-[#000000] via-[#2c1243] to-[#9b5ddb];
+}
+
+.headerText {
+  @apply text-base font-medium text-[#09e4ff] tracking-widest;
+}
+
+// Stats Section
+.statsWrapper {
+  @apply px-9 mb-12;
+}
+
+.statsContainer {
+  @apply text-center;
+}
+
+.overText {
+  @apply text-[#9ba41b] text-2xl mb-1 font-medium;
+}
+
+.numberText {
+  @apply text-5xl font-semibold text-white mb-1;
+}
+
+.jobsText {
+  @apply text-[#f4b91f] text-lg font-normal mb-6;
+}
+
+.descriptionMain {
+  @apply text-white text-sm leading-relaxed max-w-2xl mx-auto mb-4;
+}
+
+.promiseLabel {
+  @apply text-[#00e1f9] text-sm mb-2 tracking-wider;
+}
+
+.promiseDescription {
+  @apply text-white text-sm mb-16;
+}
+
+// How Does This Work Title
+.workTitle {
+  @apply text-4xl text-center mb-12 mt-8 text-[#00ffff];
+}
+
+// Steps Container
+.stepsContainer {
+  @apply grid grid-cols-3 gap-32 px-9;
+}
+
+// Step Card
+.stepCard {
+  @apply flex flex-col items-center text-center;
+}
+
+// Step Number Circle
+.stepNumberCircle {
+  @apply w-12 h-12 rounded-full flex items-center justify-center font-bold;
+}
+
+.stepNumberText {
+  @apply text-[#00ffff] font-medium text-3xl;
+}
+
+// Image Circle
+.imageCircle {
+  @apply w-48 h-48 rounded-full flex items-center justify-center mb-6 overflow-hidden;
+}
+
+.circleImage {
+  @apply w-full h-full object-cover;
+}
+
+// Step Content
+.stepTitle {
+  @apply text-[#00ffff] text-sm mb-3 font-semibold;
+}
+
+.stepDescription {
+  @apply text-white text-sm font-semibold;
+}
+
+// Step Content Wrapper
+.stepContentWrapper {
+  @apply w-52 text-start;
+}
+
+// App Section
+.appSection {
+  @apply flex w-full mt-16 overflow-hidden border rounded-xl;
+}
+
+.appContent {
+  @apply flex flex-col pt-20 pl-9 w-[50%] bg-[#671E71];
+}
+
+.appText {
+  @apply mb-12 text-white;
+}
+
+.appTitle {
+  @apply text-4xl font-medium;
+}
+
+.appDescription {
+  @apply text-lg font-normal;
+}
+
+.appImageWrapper {
+  @apply relative w-[50%];
+}
+
+.appLogo {
+  @apply absolute top-24 left-44;
+}
+
+// Store Section
+.storeWrapper {
+  @apply flex gap-6 ml-6;
+}
+
+.storeCard {
+  @apply flex items-center w-44 p-1 gap-4 bg-black border rounded cursor-pointer;
+}
+
+.storeText {
+  @apply text-white;
+}
+
+.storeSubtitle {
+  @apply text-[10px];
+}
+
+.storeTitle {
+  @apply text-lg font-semibold;
+}

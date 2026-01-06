@@ -1,0 +1,61 @@
+.card {
+  @apply flex justify-around  px-5 py-7 mx-11;
+
+  background: linear-gradient(90deg, #000000 0%, #2b0f46 45%, #8a4cc9 100%);
+
+  border: 1px solid;
+  border-image-slice: 1;
+  border-image-source: linear-gradient(
+    199.12deg,
+    #e5e7eb 17.96%,
+    #4cbcc7 60.69%,
+    #a42eeb 69.45%,
+    #fff706 76.8%,
+    #86d50e 90.81%
+  );
+}
+.left {
+  @apply flex flex-col items-start max-w-[60%] px-9  border-r border-r-gray-600;
+
+  .leftHead {
+    @apply flex items-center gap-14 mx-9;
+    h2 {
+      @apply text-[2rem] font-bold leading-tight flex gap-[7.3rem] items-center;
+      color: #22e6f6;
+
+      span {
+        @apply text-white text-[1.2rem] font-medium pt-5;
+      }
+    }
+  }
+  p {
+    @apply text-white text-[1.2rem] mt-8 ml-[2.6rem] text-left;
+  }
+
+  h3 {
+    @apply text-[1.7rem]  font-semibold mt-4 text-right ml-[6rem];
+    color: #22e6f6;
+  }
+}
+.divider {
+  @apply w-px bg-white/20;
+}
+
+.right {
+  @apply flex flex-col flex-1 items-start max-w-[41%];
+}
+
+.right p {
+  @apply text-white text-[0.83rem] leading-relaxed text-left;
+  max-width: 620px;
+}
+.buttonWrap {
+  @apply w-full flex justify-end mt-2;
+}
+
+.buttonWrap button {
+  @apply px-8 py-3 text-sm font-semibold
+         border border-white text-white
+         tracking-wide;
+  background: linear-gradient(105.29deg, #010101 49.54%, #bb67ff 91.15%);
+}

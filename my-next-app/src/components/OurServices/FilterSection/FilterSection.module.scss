@@ -1,0 +1,189 @@
+// .select {
+//   @apply w-64 h-6 rounded px-3 py-5 text-white border-2 border-t-[#03e4ff] border-l-[#cfae17] border-b-[#03e4ff] border-r-[#cfae17] bg-transparent  ;
+
+//   span {
+//     @apply text-white;
+//   }
+// }
+// .selectleft {
+//   @apply w-64 h-6 rounded px-3 py-5 text-white border-[#B547E4] bg-transparent  ;
+
+//   span {
+//     @apply text-[#09E4FF] text-lg;
+//   }
+// }
+
+
+// .tabs {
+//   @apply flex gap-0 rounded;
+// }
+
+// .activeTab {
+//   @apply bg-white w-32 text-black px-7 py-5;
+// }
+
+// .inactiveTab {
+//   @apply bg-gradient-to-r from-[#000000] via-[#13051f] to-[#5B2189] w-32 px-7 py-5 border ;
+// }
+
+
+
+
+
+// Header Styles
+.headerContainer {
+  @apply flex items-center justify-between py-2 px-9 bg-gradient-to-r from-[#000000] via-[#27113a] to-[#AB67DB];
+}
+
+.filterHeader {
+  @apply flex gap-2;
+}
+
+.filterTitle {
+  @apply text-[#09E4FF] text-xl font-semibold;
+}
+
+.headerContent {
+  @apply flex items-center gap-9;
+}
+
+.headerText {
+  @apply font-semibold text-center text-white;
+}
+
+.headerHighlight {
+  @apply text-[#e69d00];
+}
+
+.headerActions {
+  @apply flex items-center gap-3;
+}
+
+.select {
+  @apply w-64 h-6 rounded px-3 py-5 text-white border-2 border-t-[#03e4ff] border-l-[#cfae17] border-b-[#03e4ff] border-r-[#cfae17] bg-transparent;
+
+  span {
+    @apply text-white;
+  }
+}
+
+.serviceButton {
+  @apply w-64 h-6 rounded px-3 py-5 text-white border-2 border-t-[#03e4ff] border-l-[#cfae17] border-b-[#03e4ff] border-r-[#cfae17] bg-gradient-to-r from-[#421D61] via-[#4c1e71] to-[#B382DB];
+}
+
+// Main Container
+.mainContainer {
+  @apply flex gap-12 py-9 px-9;
+}
+
+// Sidebar
+.sidebar {
+  @apply flex flex-col gap-3;
+}
+
+.tabs {
+  @apply flex gap-0 rounded;
+}
+
+.activeTab {
+  @apply bg-white w-32 text-black px-7 py-5;
+}
+
+.inactiveTab {
+  @apply bg-gradient-to-r from-[#000000] via-[#13051f] to-[#5B2189] w-32 px-7 py-5 border;
+}
+
+.sidebarFilters {
+  @apply flex flex-col gap-3;
+}
+
+.selectleft {
+  @apply w-64 h-6 rounded px-3 py-5 text-white border-[#B547E4] bg-transparent;
+
+  span {
+    @apply text-[#09E4FF] text-lg;
+  }
+}
+
+.filterItem {
+  @apply flex items-center justify-between px-3 text-white;
+}
+
+.filterItemLabel {
+  @apply flex gap-2;
+}
+
+.chevronIcon {
+  @apply [stroke-width:3];
+}
+
+.checkIcon {
+  @apply w-5 h-5 text-green-400 [stroke-width:3] border-2;
+}
+
+// Content Container
+.contentContainer {
+  @apply flex flex-col;
+}
+
+.descriptionText {
+  @apply text-xs text-center text-white;
+}
+
+// Card Styles
+.cardHeaderContainer {
+  @apply flex flex-col items-center;
+}
+
+.cardHeader {
+  @apply mt-4 mb-6 py-2 w-60 text-center text-white border border-[#393939] rounded bg-gradient-to-r from-[#010101] via-[#131313] to-[#BB67FF];
+}
+
+.serviceCard {
+  @apply relative border-2 w-[70%] ml-10 pt-4 pb-12 pl-10 pr-10 rounded-xl;
+}
+
+.serviceCardReverse {
+  @apply relative border-2 w-[70%] ml-64 pt-4 pb-12 pl-10 pr-10 rounded-xl;
+}
+
+.cardWrapperReverse {
+  @apply flex flex-col;
+}
+
+.contentReverse {
+  @apply flex justify-end;
+}
+
+.cardDescription {
+  @apply text-sm font-semibold leading-5 text-white w-[80%];
+}
+
+.servicesGrid {
+  @apply flex items-center justify-between text-white w-[75%] mt-5;
+}
+
+.servicesColumn {
+  @apply flex flex-col gap-2;
+}
+
+.serviceItemBox {
+  @apply flex items-center w-48 gap-3 px-1 py-1 border border-[#DC8BFF] rounded;
+}
+
+.serviceCheckIcon {
+  @apply w-5 h-5 text-[#008001] [stroke-width:5] border-2;
+}
+
+.serviceItemText {
+  @apply font-semibold;
+}
+
+.cardImageLeft {
+  @apply absolute top-0 left-[88%];
+}
+
+.cardImageRight {
+  @apply absolute top-0 right-[88%];
+}
+

@@ -1,0 +1,57 @@
+@charset "UTF-8";
+.card {
+  @apply flex justify-between px-5 py-7 mx-11;
+  background: linear-gradient(90deg, #000000 0%, #2b0f46 45%, #8a4cc9 100%);
+  border: 1px solid;
+  border-image-slice: 1;
+  border-image-source: linear-gradient(199.12deg, #e5e7eb 17.96%, #4cbcc7 60.69%, #a42eeb 69.45%, #fff706 76.8%, #86d50e 90.81%);
+}
+
+/* LEFT SIDE — NOT CENTER */
+.left {
+  @apply flex flex-col items-start max-w-[50%] px-9 border-r border-r-gray-600;
+}
+.left .leftHead {
+  @apply flex items-center gap-9;
+}
+.left .leftHead h2 {
+  @apply text-[2.3rem] font-bold leading-tight flex gap-11 items-center;
+  color: #22e6f6;
+}
+.left .leftHead h2 span {
+  @apply text-white text-[1.2rem] font-medium pt-5;
+}
+.left p {
+  @apply text-white text-[1.2rem] mt-12 text-left;
+}
+.left h3 {
+  @apply text-[1.7rem] font-semibold mt-4 text-right ml-9;
+  color: #22e6f6;
+}
+
+/* DIVIDER */
+.divider {
+  @apply w-px bg-white/20;
+}
+
+/* RIGHT SIDE */
+.right {
+  @apply flex flex-col flex-1 items-start max-w-[50%];
+}
+
+.right p {
+  @apply text-white text-[1.05rem] leading-relaxed text-left;
+  max-width: 620px;
+}
+
+/* BUTTON — EXACT RIGHT ALIGN */
+.buttonWrap {
+  @apply w-full flex justify-end mt-10;
+}
+
+.buttonWrap button {
+  @apply px-8 py-3 text-sm font-semibold
+         border border-white text-white
+         tracking-wide;
+  background: linear-gradient(105.29deg, #010101 49.54%, #bb67ff 91.15%);
+}/*# sourceMappingURL=JourneyCard.module.css.map */

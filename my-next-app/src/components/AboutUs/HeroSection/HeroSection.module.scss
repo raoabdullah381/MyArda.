@@ -1,0 +1,51 @@
+.heroSec {
+  @apply bg-black p-16 mx-5;
+}
+.actionList {
+  @apply flex flex-col gap-6 items-start;
+}
+
+.actionButton {
+  @apply flex items-center justify-between
+      w-[230px] h-8
+      pr-[0.4rem]
+      text-white font-medium
+      cursor-pointer
+      transition-all duration-200
+      rounded-[0.3rem]
+      bg-[linear-gradient(90deg,#8b2cff_0%,#ff006a_100%)];
+
+  &.actionButtonOutlined {
+    @apply rounded-full;
+  }
+
+  .actionIcon {
+    @apply w-8 h-8 rounded-full
+        flex items-center justify-center
+        text-sm;
+  }
+
+  .actionIconImg{
+    @apply w-4 h-4;
+  }
+
+  .actionText {
+    @apply flex-1 text-center text-lg font-normal;
+  }
+
+  .actionArrow {
+    @apply text-xl font-normal opacity-90;
+  }
+}
+
+
+
+
+
+.heading {
+  @apply w-full flex items-center justify-center;
+  background: linear-gradient(90.17deg, #000000 20.06%, #ab67db 100%);
+  h1 {
+    @apply text-[#09e4ff] text-[2.5rem] font-semibold;
+  }
+}

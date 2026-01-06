@@ -1,0 +1,46 @@
+.section {
+  @apply py-24;
+}
+
+.card {
+  @apply border-2 border-white/20 px-6 py-6 mx-16 rounded-[12px] bg-[rgb(27,23,59)];
+}
+
+.row {
+  @apply flex items-center gap-36;
+}
+.row1 {
+  @apply flex items-center gap-44 pl-16 ;
+}
+.reverse {
+  @apply flex-row-reverse;
+}
+
+.text {
+  @apply max-w-[29.8rem] py-3;
+
+  .textlast{
+    @apply text-[.2rem];
+}
+  h2 {
+    @apply text-white text-[2rem] font-bold mb-2;
+  }
+
+  p {
+    @apply text-white text-[1.4rem] leading-relaxed ;
+  }
+}
+.textShort {
+  @apply flex flex-col gap-2;
+  p {
+    @apply text-[1.2rem] leading-7;
+  }
+}
+
+.media {
+  @apply flex justify-center items-center;
+}
+
+.image {
+  @apply rounded-xl object-cover;
+}

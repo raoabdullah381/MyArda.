@@ -1,0 +1,8 @@
+.wrapper {
+  @apply min-h-screen w-full pt-1;
+  background-image: url("/AboutUs/Aboutusmain.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: black;
+}/*# sourceMappingURL=PageWrapper.module.css.map */

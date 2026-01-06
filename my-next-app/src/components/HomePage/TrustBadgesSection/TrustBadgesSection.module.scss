@@ -1,0 +1,29 @@
+// src/components/homepage/TrustBadgesSection.module.scss
+.section{
+    @apply py-2;
+     background: radial-gradient(
+      70% 200% at 100% 100%,
+      rgba(96, 33, 158, 1),
+      transparent 60%
+    ),
+    radial-gradient(
+      50% 50% at 100% 0%,
+      rgba(96, 33, 158, 0.5),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #000000 0%, #050505 40%, #000000 100%);
+
+}
+
+.badgeCard {
+  @apply relative w-36 h-36 flex flex-col items-center justify-center text-white rounded-ss-3xl rounded-ee-3xl border-2 border-transparent bg-clip-padding
+  [background:linear-gradient(#000,#000)_padding-box,linear-gradient(#FF0000,#5100A3)_border-box];
+}
+
+.iconWrapper {
+  @apply my-4 w-16 h-16 rounded-full bg-white/10 flex items-center justify-center;
+}
+
+.title {
+  @apply text-center text-sm font-medium leading-tight;
+}

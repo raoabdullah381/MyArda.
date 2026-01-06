@@ -1,0 +1,51 @@
+.hero {
+  @apply bg-black py-8;
+}
+
+.stepWrapper {
+  @apply relative flex items-center gap-3;
+}
+
+.step {
+  @apply flex gap-3;
+}
+
+.stepCircle {
+  @apply bg-red-600 rounded-full flex items-center justify-center mt-[6px] z-10 w-10 h-10;
+}
+
+.stepTitle {
+  @apply text-purple-400 font-bold text-sm;
+}
+
+.stepDesc {
+  @apply text-gray-300 text-sm;
+}
+
+.stepConnector {
+  @apply absolute left-[1.1rem] top-6 w-1 bg-red-600 z-0 h-[90%];
+}
+
+.stepWrapper:last-child .stepConnector {
+  @apply hidden;
+}
+
+.storeWrapper {
+  @apply flex justify-center gap-6 pt-20;
+}
+
+.storeCard {
+  @apply flex items-center w-40 gap-4 px-1 bg-black border border-gray-600 rounded cursor-pointer;
+}
+
+.storeText {
+  @apply text-white;
+}
+
+.storeSubtitle {
+  @apply text-xs;
+}
+
+.storeTitle {
+  @apply text-lg font-semibold;
+}

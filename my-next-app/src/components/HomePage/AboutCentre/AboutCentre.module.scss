@@ -1,0 +1,38 @@
+.section {
+  @apply bg-black relative pb-9 px-9 overflow-hidden;
+   background:
+    radial-gradient(
+      70% 50% at 100% 100%,
+      rgba(96, 33, 158, 0.557),
+      transparent 50%
+    ),
+    linear-gradient(180deg, #000000 0%, #050505 40%, #000000 100%);
+}
+
+.wrapper {
+  @apply flex justify-between;
+}
+
+.imageBox {
+  @apply relative w-[400px] h-[460px] border-2 border-[#a855f7];
+}
+
+.image {
+  @apply object-contain;
+}
+
+.content {
+  @apply flex flex-col gap-9 max-w-[750px];
+}
+
+.heading {
+  @apply text-4xl text-start font-bold text-[#9232e9];
+}
+
+.card {
+  @apply rounded-xl p-6 text-sm text-center font-semibold bg-[#222121] border text-white;
+}
+
+.brandRed {
+  @apply font-semibold text-[#ff0606] text-2xl;
+}

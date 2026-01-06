@@ -1,0 +1,90 @@
+// src/components/homepage/JobsByCountrySection.module.scss
+.section {
+  @apply py-20 px-9;
+  background: radial-gradient(
+      45% 30% at 30% 0%,
+      rgba(129, 1, 1, 0.493),
+      transparent 60%
+    ),
+    radial-gradient(
+      45% 30% at 70% 0%,
+      rgba(129, 1, 1, 0.493),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #000000 0%, #050505 40%, #000000 100%);
+}
+
+.heading {
+  @apply text-center text-5xl font-bold text-white mb-16;
+}
+
+.main{
+    @apply flex flex-wrap justify-between;
+}
+
+
+.card {
+  @apply relative w-[48%] h-52 overflow-hidden border-2 border-transparent mb-8
+   [background:linear-gradient(#000,#000)_padding-box,linear-gradient(#FF0000,#5100A3)_border-box];
+  
+}
+
+.ribbon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.ribbon::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 160%;
+  height: 160%;
+  background: linear-gradient(90deg, #58bacb 30%, #eb0f12 50%, #fce5e3 100%);
+  transform: rotate(45deg) translate(-30%, -50%);
+}
+
+.ribbonup span {
+    @apply font-semibold text-2xl absolute top-3 text-white right-0 rotate-45; 
+}
+
+.ribbondown span {
+ @apply font-semibold text-3xl absolute top-8 text-white right-3 rotate-45; 
+}
+.content {
+  @apply flex flex-row;
+}
+
+.imageWrapper {
+  @apply relative w-[50%] h-52;
+}
+
+.textArea {
+  @apply w-full p-2 flex flex-col justify-center;
+}
+
+.countryName {
+  @apply text-xl font-semibold text-transparent bg-gradient-to-t from-[#2ae5de] to-[#e1ff00] bg-clip-text mb-5;
+}
+
+.descriptionWrapper {
+  @apply relative px-9;
+}
+
+.arrowIcon {
+  @apply absolute left-0 top-1 h-6 w-8 border border-green-600;
+}
+
+.serviceTitle {
+  @apply text-white font-semibold text-sm mb-3;
+}
+
+.description {
+  @apply text-gray-300 text-sm text-left;
+}

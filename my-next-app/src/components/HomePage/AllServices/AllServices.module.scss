@@ -1,0 +1,78 @@
+.services {
+  @apply relative overflow-hidden py-9;
+  background: radial-gradient(
+      50% 88% at 50% 50%,
+      rgba(237, 9, 9),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #000000 0%, #050505 40%, #000000 100%);
+}
+
+.container {
+  @apply border-2 border-[#ff0000] mx-9 px-6 py-6;
+}
+
+.header {
+  @apply flex justify-between mb-8;
+
+  .titleRow {
+    h2 {
+      @apply text-[#ff1414] text-3xl font-semibold;
+    }
+  }
+
+  p {
+    @apply text-sm text-gray-300 mt-2 mb-4;
+  }
+}
+
+.titleRow {
+  @apply flex items-center gap-2 text-red-500 text-xl font-semibold;
+}
+
+.filters {
+  @apply flex flex-col flex-wrap gap-3 items-center;
+
+  .para {
+    @apply bg-gradient-to-r from-[#b01313] to-[#6e1b92] py-1 px-3;
+  }
+
+  .selectwrapper {
+    @apply flex space-x-3;
+
+    .select {
+      @apply bg-[#8c1818] border border-[#6a5a72] text-white h-7 w-40 text-sm 
+      shadow-[0_0_1px_1px_rgb(107,91,115,0.4)];
+    }
+  }
+}
+
+.searchBox {
+  @apply flex items-center bg-[#8c1818] px-3 h-7 rounded text-white border border-[#6a5a72] gap-7 shadow-[0_0_1px_1px_rgb(107,91,115,0.4)];
+
+  input {
+    @apply bg-[#8c1818] outline-none text-sm placeholder:text-white;
+  }
+}
+
+.category {
+  @apply flex flex-col mb-4;
+}
+
+.categoryTitle {
+  @apply flex items-center mb-1 gap-4 text-[#de0000];
+}
+
+.chips {
+  @apply flex gap-x-3 gap-y-1 flex-wrap text-white;
+}
+
+.chip {
+  @apply flex items-center gap-2 bg-[#3f3f3e] px-4 py-1 rounded-full
+         text-sm whitespace-nowrap shadow-[0_0_4px_4px_rgb(0,51,102,0.2)];
+}
+
+.viewAll {
+  @apply block mx-auto;
+}
+

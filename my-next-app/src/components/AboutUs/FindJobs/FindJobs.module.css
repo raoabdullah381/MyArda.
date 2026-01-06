@@ -1,0 +1,88 @@
+.section {
+  /* body ka background already laga hua hai */
+  @apply w-full h-full;
+}
+
+/* ===== FIND JOBS ===== */
+.findJobs {
+  @apply pt-[72px] px-[140px] pb-[56px];
+}
+
+.headerRow {
+  @apply flex items-center gap-[96px];
+}
+.headerRow h2 {
+  @apply text-[40px] font-semibold text-white;
+}
+.headerRow button {
+  @apply flex items-center gap-3
+           px-[30px] py-[14px]
+           bg-[#9b5de5]
+           text-white text-[15px]
+           rounded;
+}
+
+.lists {
+  @apply mt-10 grid gap-[96px];
+  grid-template-columns: repeat(5, max-content);
+}
+.lists ul {
+  @apply list-disc pl-[18px];
+}
+.lists li {
+  @apply text-white text-[14px] mb-[10px];
+}
+
+.howWrapper {
+  @apply flex items-center justify-center;
+}
+
+/* ===== HOW IT WORKS ===== */
+.how {
+  @apply relative
+         bg-cover bg-center
+         text-center
+         pb-[100px];
+  background-image: url("/AboutUs/FindJobsimg.png");
+}
+.how::before {
+  content: "";
+  @apply absolute inset-0 bg-black/55;
+}
+.how > * {
+  @apply relative z-[2];
+}
+.how h2 {
+  @apply text-[36px] text-white mb-[88px];
+}
+.how h2 span {
+  @apply font-bold;
+}
+
+.steps {
+  @apply flex justify-center;
+}
+.steps div {
+  @apply w-[300px] text-white text-center;
+}
+.steps span {
+  @apply text-[14px] font-semibold;
+}
+.steps h3 {
+  @apply my-[14px] text-[19px];
+}
+.steps p {
+  @apply text-[11px] leading-[1.6];
+}
+
+.green {
+  @apply text-[#b8ff5c];
+}
+
+.cyan {
+  @apply text-[#22e6f6];
+}
+
+.stepsText {
+  @apply border-r border-r-gray-400;
+}/*# sourceMappingURL=FindJobs.module.css.map */

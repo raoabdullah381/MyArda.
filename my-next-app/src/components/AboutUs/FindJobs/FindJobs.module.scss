@@ -1,0 +1,95 @@
+.section {
+  @apply w-full h-full;
+}
+.findJobs {
+  @apply pt-[72px] px-[140px] pb-[56px];
+}
+
+.headerRow {
+  @apply flex items-center gap-[96px];
+
+  h2 {
+    @apply text-[3rem] font-semibold text-white;
+  }
+
+  button {
+    @apply flex items-center gap-3
+           px-[30px] py-[14px]
+           bg-[#9b5de5]
+           text-white text-[15px]
+           rounded;
+  }
+}
+
+.lists {
+  @apply mt-10 grid gap-[96px];
+  grid-template-columns: repeat(5, max-content);
+
+  ul {
+    @apply list-disc pl-[18px];
+  }
+  .listNone {
+    @apply list-none;
+  }
+
+  li {
+    @apply text-white text-[14px] mb-[10px];
+  }
+}
+
+.wrapper {
+  @apply relative overflow-hidden ml-44;
+  width: 80%;
+  min-height: 480px;
+
+  background-image: url("/AboutUs/FindJobsimg.png");
+  background-size: cover;
+  background-position: center;
+}
+.overlay {
+  @apply absolute inset-0 bg-black bg-opacity-60;
+}
+.content {
+  @apply relative z-10 px-6 py-16 text-white;
+}
+
+.title {
+  @apply text-4xl font-semibold text-center mb-16;
+}
+
+.brand {
+  @apply font-bold;
+}
+.steps {
+  @apply grid grid-cols-3 gap-14;
+}
+
+.step {
+  @apply relative flex flex-col items-center text-center;
+}
+
+.withBorder {
+  @apply border-l border-white border-opacity-40;
+}
+.number {
+  @apply text-white text-xl font-semibold mb-2 block;
+}
+
+.stepTitle {
+  @apply block text-[1.4rem] font-semibold uppercase tracking-wide mb-3;
+}
+
+.yellow {
+  @apply text-yellow-400;
+}
+
+.blue {
+  @apply text-blue-400;
+}
+
+.gray {
+  @apply text-gray-200;
+}
+.step p {
+  @apply text-[0.9rem] leading-relaxed text-white;
+}

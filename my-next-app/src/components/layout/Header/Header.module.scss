@@ -1,0 +1,38 @@
+.header {
+  @apply bg-transparent px-9 pt-9;
+}
+
+.header__item {
+  @apply text-[#C467F2] px-3 py-1 rounded underline underline-offset-8 
+         hover:no-underline hover:text-white 
+         transition-all duration-300 ease-in-out;
+
+  background-image: linear-gradient(transparent, transparent);
+
+  &:hover {
+    @apply bg-gradient-to-r from-purple-600 to-pink-600;
+    background-image: linear-gradient(to right, #9333ea, #ec4899);
+  }
+}
+
+.header__item__noUnderline {
+  @apply no-underline hover:no-underline;
+}
+
+.header__dropdownTrigger {
+  @apply hover:text-white transition-colors;
+}
+
+.dropdownWrapper {
+  @apply flex border rounded;
+  @apply [background:linear-gradient(#000_#000)_padding-box,_linear-gradient(to_right,#ff4500,#ffff00,#00ff00)_border-box]
+  [background-clip:padding-box,border-box];
+}
+
+.select {
+  @apply w-72 h-6 rounded px-6 py-4 text-white border-transparent bg-black/50;
+
+  span {
+    @apply text-white;
+  }
+}

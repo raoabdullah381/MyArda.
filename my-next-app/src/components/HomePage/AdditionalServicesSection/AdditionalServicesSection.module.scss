@@ -1,0 +1,84 @@
+// src/components/homepage/AdditionalServicesSection.module.scss
+.section {
+  @apply py-10 px-9;
+   background: radial-gradient(
+      70% 90% at 0% 50%,
+      rgba(122, 15, 4, 1),
+      transparent 60%
+    ),
+    radial-gradient(
+      70% 90% at 100% 50%,
+      rgba(96, 33, 158, 1),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #000000 0%, #050505 40%, #000000 100%);
+}
+
+.newsletterBar {
+  @apply flex items-center justify-between bg-[#282727]/90 p-8 mb-8;
+}
+
+.newsletterText {
+  @apply text-[#bababa] mb-6 md:mb-0;
+}
+
+.newsletterText h3 {
+  @apply text-3xl font-bold;
+}
+
+.newsletterText p {
+  @apply text-2xl font-medium text-gray-300;
+}
+
+.newsletterForm {
+  @apply flex w-full md:w-auto gap-0;
+}
+
+.emailInput {
+  @apply px-6 py-4 bg-[#282727]/80 text-white w-96 border-2 border-[#bababa] border-r-0 focus:outline-none;
+}
+
+.signUpBtn {
+  @apply px-10 py-4 bg-[#4e4e4e] border-l-0 text-white font-bold border-2 border-[#bababa];
+}
+
+.mainHeading {
+  @apply text-center text-3xl font-bold text-white mb-6;
+}
+
+.subText {
+  @apply text-center text-lg text-gray-400 mb-8 leading-relaxed;
+}
+
+.accordion {
+  @apply max-w-4xl mx-auto;
+}
+
+.accordionItem {
+  @apply bg-black/20 hover:bg-purple-950/20 mb-2 overflow-hidden border border-[#37415180] data-[state=open]:border-purple-500 data-[state=open]:shadow-lg data-[state=open]:shadow-purple-500/30 
+  hover:border-2 hover:border-purple-500 hover:shadow-lg hover:shadow-purple-500/30 data-[state=open]:border-2;
+  transition: all 0.1s ease;
+}
+
+.trigger {
+  @apply flex justify-between items-center w-full px-6 py-4 text-left hover:no-underline;
+  &:focus-visible {
+    @apply outline-none;
+  }
+}
+
+.headerContent {
+  @apply flex items-center gap-6;
+}
+
+.number {
+  @apply text-gray-500 font-semibold text-base;
+}
+
+.title {
+  @apply text-white text-lg font-medium;
+}
+
+.content {
+  @apply px-6 pb-6 pt-2 text-gray-300 bg-black/40;
+}

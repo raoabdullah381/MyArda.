@@ -1,0 +1,100 @@
+// src/components/layout/Footer.module.scss
+.footer {
+  @apply py-16;
+  background: #000000;
+  color: white;
+}
+
+.mainGrid {
+  @apply grid grid-cols-1 lg:grid-cols-5 gap-12 mb-4;
+}
+
+.leftColumn {
+  @apply lg:col-span-1;
+}
+
+.logo {
+  @apply mb-6;
+}
+
+.description {
+  @apply text-[#4cbcc7] text-base leading-relaxed mb-28;
+}
+
+.socialText {
+  @apply text-white text-base mb-4;
+}
+
+.socialIcons {
+  @apply flex gap-4;
+}
+
+.icon {
+  @apply rounded-full flex items-center justify-center text-white text-xl;
+}
+
+.columnsGrid {
+  @apply lg:col-span-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12;
+}
+
+.column {
+  @apply space-y-6;
+}
+
+.columnTitle {
+  @apply text-[#4cbcc7] text-base font-bold mb-4;
+}
+
+.subTitle {
+  @apply text-[#4cbcc7] text-base font-bold mt-8 mb-4;
+}
+
+.list {
+  @apply space-y-2 list-disc;
+}
+
+.listItem {
+  @apply text-white leading-relaxed text-xs marker:text-[#4cbcc7];
+}
+
+.bottomBar {
+  @apply flex items-center justify-between gap-8;
+}
+
+.appButtons {
+  @apply flex gap-6;
+}
+
+.bottomLinks {
+  @apply flex flex-wrap gap-6 justify-center;
+}
+
+.link {
+  @apply text-[#4cbcc7] hover:text-cyan-300 transition;
+}
+
+.copyright {
+  @apply text-[#4cbcc7] text-center mx-32;
+}
+
+
+
+.storeWrapper {
+  @apply flex gap-2;
+}
+
+.storeCard {
+  @apply flex items-center w-32 p-1 gap-4 bg-black border border-gray-600 rounded cursor-pointer;
+}
+
+.storeText {
+  @apply text-white;
+}
+
+.storeSubtitle {
+  @apply text-[9px];
+}
+
+.storeTitle {
+  @apply text-[14px] font-semibold;
+}

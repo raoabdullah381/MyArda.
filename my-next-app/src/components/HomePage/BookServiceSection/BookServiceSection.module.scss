@@ -1,0 +1,52 @@
+// src/components/homepage/EarnWithUsSection.module.scss
+.section {
+  @apply  px-9 py-9;
+  background: radial-gradient(
+      70% 100% at 100% 00%,
+      rgba(96, 33, 158, 1),
+      transparent 60%
+    ),
+    radial-gradient(
+      45% 30% at 30% 100%,
+      rgba(129, 1, 1, 0.493),
+      transparent 60%
+    ),
+    radial-gradient(
+      45% 30% at 70% 100%,
+      rgba(129, 1, 1, 0.493),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #000000 0%, #050505 40%, #000000 100%);
+}
+
+
+.heading {
+  @apply text-center text-4xl font-bold mb-12 text-[#EA1729];
+}
+
+.main {
+  @apply flex items-center justify-between w-full h-full;
+}
+
+.cardimg{
+  @apply relative w-[575px] h-[400px];
+}
+
+.contentCard {
+  @apply py-20 px-5 w-[575px] h-[400px] bg-white/40 border-white/20 border-4 rounded-es-[20%] rounded-se-[20%];
+}
+
+.paragraphup {
+  @apply text-white/90 text-base;
+}
+.paragraghdown {
+  @apply text-white/90 text-base text-center mb-10;
+}
+
+.subHeading {
+  @apply text-3xl text-[#A144FF] font-bold text-center;
+}
+
+.booknow_btn{
+  @apply flex justify-center items-center;
+}

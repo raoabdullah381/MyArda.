@@ -1,0 +1,48 @@
+.section {
+  @apply mt-20;
+  background-image: url("/AboutUs/AboutUsBanner1.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  .SectionContent {
+    @apply flex flex-col justify-center h-full;
+
+    .BannerCards {
+      @apply flex  justify-center gap-4 px-24;
+
+      .BannerCardText {
+        @apply flex flex-col gap-6 w-[60%] leading-8 px-9;
+
+        h1 {
+          @apply text-[2.8rem] font-semibold text-white m-0;
+        }
+
+        p {
+          @apply text-[16px] font-semibold text-cyan-400;
+        }
+      }
+    }
+    .BannerCardInfo {
+      @apply flex flex-col px-[6.4rem] pt-9;
+      h1 {
+        @apply text-[2.8rem] font-semibold text-white ml-8;
+      }
+      p {
+        @apply text-white font-normal text-[1.4rem] pl-[11rem];
+      }
+    }
+  }
+  .BannerFooter {
+    @apply flex justify-center gap-16 ;
+    .FooterVal {
+      @apply flex flex-col items-center gap-1 py-10;
+      span {
+        @apply text-cyan-400 text-[2rem] font-bold;
+      }
+      p {
+        @apply text-white text-[1.4rem] font-normal;
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+.main {
+  @apply bg-[url('/AboutUs/Aboutusmain.svg')] bg-cover bg-center;
+}
+
+/* ===== OVERLAY ===== */
+.overlay {
+  @apply fixed inset-0 bg-black/70 flex items-center justify-center z-50;
+  backdrop-filter: blur(4px);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.section {
+  @apply flex items-center justify-center relative z-10;
+}
+
+.popup {
+  @apply relative w-[1000px]
+         rounded-[24px] p-[40px] z-10
+         text-white border border-white
+         max-h-[90vh] overflow-y-auto;
+  background: linear-gradient(
+    107.42deg,
+    rgba(39, 11, 47, 0.9025) 18%,
+    rgba(97, 35, 116, 0.95) 60.81%,
+    rgba(113, 42, 136, 0.95) 77.65%,
+    rgba(138, 52, 165, 0.95) 97.52%
+  );
+  animation: slideUp 0.4s ease-out;
+
+  /* Hide scrollbar */
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===== HEADER ===== */
+.header {
+  @apply flex items-end justify-between mb-[40px];
+
+  h1 {
+    @apply text-[36px] font-semibold;
+  }
+}
+
+/* ===== CONTENT ===== */
+.content {
+  @apply grid grid-cols-[1.8fr_1fr] gap-[20px];
+}
+
+.help {
+  @apply text-[18px] font-medium mt-6 mb-10 text-center;
+}
+
+/* ===== LEFT ===== */
+.left {
+  @apply relative;
+  .sections {
+    @apply flex gap-[80px] mb-[40px];
+
+    div {
+      h3 {
+        @apply text-[#2B86B6] text-[18px] font-semibold leading-5 w-[7rem] underline underline-offset-4 mb-4;
+      }
+
+      p {
+        @apply text-[14px] text-white/90 w-[12rem];
+      }
+    }
+  }
+
+  .officeTitle {
+    @apply text-[16px] mb-[20px];
+  }
+
+  .offices {
+    @apply grid grid-cols-2 gap-[20px];
+  }
+
+  .officeCard {
+    @apply relative p-[16px]
+           border border-white/20
+           bg-black/50;
+    h4 {
+      @apply text-[#2ee59d] font-semibold mb-1;
+    }
+
+    p {
+      @apply text-[13px] leading-3;
+    }
+    .flag {
+      @apply absolute top-0 right-0 w-[50px] h-[30px];
+    }
+  }
+}
+
+/* ===== RIGHT FORM ===== */
+.formCard {
+  @apply bg-black rounded-[20px] p-[24px]
+         flex flex-col gap-[14px];
+}
+
+.input {
+  @apply w-full rounded-[8px] px-[16px] py-[12px]
+         bg-[#e5e5e5] text-black text-[14px]
+         placeholder:text-black/50 outline-none;
+}
+
+.textarea {
+  @apply resize-none h-[120px];
+}
+
+.attach {
+  @apply text-[12px] text-white/80;
+}
+
+.checkbox {
+  @apply flex items-start gap-2 text-[12px] text-white/80;
+}
+
+.sendBtn {
+  @apply mt-[10px] w-full py-[12px]
+         rounded-[8px]
+         bg-[#8c3fb0]
+         text-white font-semibold
+         hover:bg-[#7a2f95] transition;
+}

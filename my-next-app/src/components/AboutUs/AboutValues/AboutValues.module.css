@@ -1,0 +1,41 @@
+.section {
+  @apply py-24;
+}
+
+.card {
+  @apply rounded-2xl border border-white/20 px-12 py-14 mx-16;
+  background: radial-gradient(120% 120% at top left, rgba(120, 0, 200, 0.35), rgba(10, 0, 30, 0.95));
+}
+
+.row {
+  @apply flex items-center justify-between;
+}
+
+.reverse {
+  @apply flex-row-reverse;
+}
+
+.text {
+  @apply max-w-[29.8rem];
+}
+.text h2 {
+  @apply text-white text-5xl font-bold mb-5;
+}
+.text p {
+  @apply text-gray-200 text-[1.4rem] leading-relaxed;
+}
+
+.textShort {
+  @apply flex flex-col gap-3;
+}
+.textShort p {
+  @apply text-[1.2rem] leading-none;
+}
+
+.media {
+  @apply flex justify-center items-center;
+}
+
+.image {
+  @apply rounded-xl object-cover;
+}/*# sourceMappingURL=AboutValues.module.css.map */

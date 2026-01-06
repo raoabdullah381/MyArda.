@@ -1,0 +1,43 @@
+.section {
+  @apply min-h-[80vh] w-full mt-20;
+  background-image: url("/AboutUs/AboutUsBannerCard.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.section .SectionContent {
+  @apply flex flex-col justify-center h-full;
+}
+.section .SectionContent .BannerCards {
+  @apply flex justify-center gap-4 px-20;
+}
+.section .SectionContent .BannerCards .BannerCardText {
+  @apply flex flex-col gap-2 w-[84%] px-9;
+}
+.section .SectionContent .BannerCards .BannerCardText h1 {
+  @apply text-[3rem] font-bold text-white m-0;
+}
+.section .SectionContent .BannerCards .BannerCardText p {
+  @apply text-[19px] font-bold text-cyan-400;
+}
+.section .SectionContent .BannerCardInfo {
+  @apply flex flex-col px-[6.4rem] pt-9;
+}
+.section .SectionContent .BannerCardInfo span {
+  @apply text-white font-bold text-[3.2rem];
+}
+.section .SectionContent .BannerCardInfo p {
+  @apply text-white font-semibold text-[1.6rem] pl-28;
+}
+.section .BannerFooter {
+  @apply flex justify-center gap-20 pr-10;
+}
+.section .BannerFooter .FooterVal {
+  @apply flex flex-col items-center gap-1 py-10;
+}
+.section .BannerFooter .FooterVal span {
+  @apply text-cyan-400 text-[1.7rem] font-bold;
+}
+.section .BannerFooter .FooterVal p {
+  @apply text-white text-[1.4rem] font-semibold;
+}/*# sourceMappingURL=WhoWeAreBanner.module.css.map */

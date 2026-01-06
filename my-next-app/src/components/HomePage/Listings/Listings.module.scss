@@ -1,0 +1,59 @@
+.listings {
+  @apply relative overflow-hidden py-6;
+  background: radial-gradient(
+      50% 100% at 50% 50%,
+      rgba(237, 9, 9),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #000000 0%, #050505 40%, #000000 100%);
+}
+
+.listings_btns {
+  @apply flex justify-between items-center px-9 pt-10 mb-5;
+}
+
+.cardsRow {
+  @apply flex gap-1 overflow-x-auto;
+
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.card {
+  @apply relative min-w-[190px] h-[140px] overflow-hidden border-2 border-white rounded-ss-3xl rounded-ee-3xl ml-9;
+}
+
+.cardImg {
+  @apply object-cover object-center;
+}
+
+.cardOverlay {
+  @apply absolute inset-0 flex flex-col justify-between;
+}
+
+.cardHeader {
+  @apply flex bg-black bg-opacity-60 rounded-ss-3xl rounded-ee-3xl py-2 px-6 gap-2 whitespace-nowrap;
+}
+
+.cardHeaderImg {
+  @apply font-extrabold;
+}
+
+.cardTitle {
+  @apply text-white text-xs;
+}
+
+.cardFooter {
+  @apply flex justify-center items-center bg-black bg-opacity-60 rounded-ss-3xl rounded-ee-3xl py-1 px-[30px] whitespace-nowrap gap-10;
+
+  span {
+    @apply text-[#feeb0d] font-semibold;
+  }
+}
+
+.cardVacancy {
+  @apply text-xs text-white;
+}

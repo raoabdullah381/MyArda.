@@ -1,0 +1,68 @@
+// src/components/homepage/JobSeekersSection.module.scss
+.section{
+  @apply py-9;
+
+  background: radial-gradient(
+      70% 100% at 100% 00%,
+      rgba(96, 33, 158, 1),
+      transparent 60%
+    ),
+    radial-gradient(
+      70% 100% at 100% 100%,
+      rgba(96, 33, 158, 1),
+      transparent 60%
+    ),
+    linear-gradient(180deg, #000000 0%, #050505 40%, #000000 100%);
+}
+
+.cardsWrapper {
+  @apply flex justify-between pb-4;
+}
+
+.card {
+  @apply relative w-56 flex-shrink-0 bg-[#4A4A4A] rounded-xl border-[4px];
+
+}
+
+.imageWrapper {
+  @apply relative h-44 min-w-fit bg-black rounded-ss-xl rounded-se-xl;
+}
+.content{
+    @apply py-1;
+}
+
+.cardTitle {
+  @apply text-base mb-1 font-semibold text-center text-[#A149FF];
+}
+
+.skillsList {
+  @apply space-y-2 px-1;
+}
+
+.skillItem {
+  @apply flex justify-between items-center border border-[#858585] bg-black rounded-lg px-4;
+}
+
+.skillName {
+  @apply text-white text-[10px] whitespace-nowrap ;
+}
+
+.skillCount {
+  @apply text-white font-semibold text-[10px] flex items-center gap-2;
+}
+
+.stars {
+  @apply text-red-500 text-[8px];
+}
+
+.totalCandidates {
+  @apply text-white text-center text-[10px] font-normal py-2;
+}
+
+.moreDetailsBtn {
+  @apply w-full bg-black text-white text-sm font-semibold py-1 border border-[#858585] px-4 rounded;
+}
+
+.sectionTitle {
+  @apply text-3xl font-bold text-[#C30515];
+}

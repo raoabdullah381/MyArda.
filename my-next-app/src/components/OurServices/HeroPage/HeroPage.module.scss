@@ -1,0 +1,67 @@
+// Hero Section
+.heroSection {
+  @apply mb-9;
+}
+
+// Navigation Buttons
+.navButtonsContainer {
+  @apply absolute z-40 flex flex-col gap-6 top-1/2 left-28 w-44;
+}
+
+.navButton {
+  @apply flex items-center justify-between;
+}
+
+.chevronIcon {
+  @apply [stroke-width:3];
+}
+
+// Gallery Section
+.galleryWrapper {
+  @apply relative w-full px-9 pt-9;
+}
+
+.galleryGrid {
+  @apply grid grid-cols-4 grid-rows-2 gap-4 h-[350px];
+}
+
+.galleryMainImage {
+  @apply col-span-3 row-span-2 overflow-hidden;
+}
+
+.galleryTopRight {
+  @apply col-span-1 row-span-1 overflow-hidden;
+}
+
+.galleryBottomRight {
+  @apply grid grid-cols-2 col-span-1 row-span-1 gap-4;
+}
+
+.galleryImage {
+  @apply object-cover w-full h-full;
+}
+
+// Bottom Text Section
+.bottomText {
+  @apply text-center;
+}
+
+.dots {
+  @apply flex gap-1 justify-center my-4;
+}
+
+.dot {
+  @apply w-2 h-2 rounded-full bg-white/50;
+}
+
+.dotActive {
+  @apply w-2 h-2 rounded-full bg-white text-white;
+}
+
+.servicesText {
+  @apply text-cyan-400 text-xl font-medium mb-2 tracking-widest;
+}
+
+.mainTagline {
+  @apply text-5xl font-semibold text-[#00ffff];
+}
